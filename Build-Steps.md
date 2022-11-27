@@ -4,7 +4,7 @@ You might be able to build with other versions and platforms, but this is my bui
 * Microsoft Windows 11.
 * [Visual Studio 2022 Community Edition](https://visualstudio.microsoft.com/downloads/).
 * [CMake > ?](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip).
-_(version bundled with Visual Studio Installer)_
+_(version bundled with Visual Studio Installer - 3.24.20220.8181 at the time)_
 * [Qt5 SDK > 5.12.0](https://www.qt.io/product/development-tools), we recommend using the online installer.
 
 
